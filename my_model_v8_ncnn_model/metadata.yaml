@@ -1,0 +1,27 @@
+description: Ultralytics my_model_v8 model trained on /content/data.yaml
+author: Ultralytics
+date: '2026-01-22T15:13:30.677300'
+version: 8.4.6
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: chair
+  1: door
+  2: fence
+  3: garbage_bin
+  4: obstacle
+  5: plant
+  6: pothole
+  7: stairs
+  8: table
+  9: vehicle
+args:
+  batch: 1
+  half: false
+channels: 3
